@@ -5,7 +5,7 @@
  * Plugin Name:       Football Poets Poem Likes
  * Description:       A Poem-liking system for Football Poets.
  * Plugin URI:        https://github.com/football-poets/poets-poem-likes
- * Version:           1.0.0
+ * Version:           1.0.1a
  * Author:            Christian Wach
  * Author URI:        https://haystack.co.uk/
  * Text Domain:       poets-poem-likes
@@ -27,7 +27,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Set our version here.
-define( 'POETS_POEM_LIKES_VERSION', '1.0.0' );
+define( 'POETS_POEM_LIKES_VERSION', '1.0.1a' );
 
 // Store reference to this file.
 define( 'POETS_POEM_LIKES_PLUGIN_FILE', __FILE__ );
