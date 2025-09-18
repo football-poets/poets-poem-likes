@@ -1,0 +1,72 @@
+# Copyright (C) 2025 Christian Wach
+# This file is distributed under the same license as the Football Poets Poem Likes plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Football Poets Poem Likes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/poets-poem-likes\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-09-18T11:18:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: poets-poem-likes\n"
+
+#. Plugin Name of the plugin
+#: poets-poem-likes.php
+msgid "Football Poets Poem Likes"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: poets-poem-likes.php
+msgid "https://github.com/football-poets/poets-poem-likes"
+msgstr ""
+
+#. Description of the plugin
+#: poets-poem-likes.php
+msgid "A Poem-liking system for Football Poets."
+msgstr ""
+
+#. Author of the plugin
+#: poets-poem-likes.php
+msgid "Christian Wach"
+msgstr ""
+
+#. Author URI of the plugin
+#: poets-poem-likes.php
+msgid "https://haystack.co.uk/"
+msgstr ""
+
+#: assets/templates/user-profile-likes.php:16
+#: assets/templates/user-profile-likes.php:21
+msgid "User Likes"
+msgstr ""
+
+#: assets/templates/user-profile-likes.php:33
+msgid "Not liked anything yet."
+msgstr ""
+
+#: poets-poem-likes.php:214
+#: poets-poem-likes.php:340
+#: poets-poem-likes.php:591
+msgid "Like"
+msgstr ""
+
+#: poets-poem-likes.php:215
+#: poets-poem-likes.php:336
+msgid "Unlike"
+msgstr ""
+
+#: poets-poem-likes.php:216
+msgid "Loading..."
+msgstr ""
+
+#: poets-poem-likes.php:372
+msgid "Not permitted"
+msgstr ""
+
+#: poets-poem-likes.php:387
+msgid "No Post found"
+msgstr ""
